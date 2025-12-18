@@ -1,0 +1,4 @@
+com\hmcts\scripts\LoginNegativeTest.class
+com\hmcts\utils\ConfigReader.class
+com\hmcts\base\BaseTest.class
+com\hmcts\scripts\LoginPositiveTest.class

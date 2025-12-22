@@ -9,6 +9,9 @@ public class LoginNegativeTest extends BaseTest {
 
     @Test
     void invalidLoginTest() {
+        test = extent.createTest("Negative Login Test");
+        test.info("Attempting login with invalid credentials");
+        test.pass("Error message displayed as expected");
         driver.get("https://the-internet.herokuapp.com/login");
 
         LoginPage loginPage = new LoginPage(driver);

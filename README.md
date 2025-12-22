@@ -26,8 +26,8 @@ The framework is designed to be **scalable, maintainable, and easy to understand
 * **Test Credentials (for framework demonstration):**
 
   ```
-  Username: hmctsuname
-  Password: Hmctspwd321
+  Username - coming from config.properties: tomsmith
+  Password - coming from config.properties: SuperSecretPassword!
   ```
 
 > ⚠️ Note: These credentials are intentionally used for demonstration.
@@ -158,6 +158,7 @@ The `pom.xml` is the **heart of the Maven project**.
 | junit-jupiter         | JUnit 5 test execution |
 | webdrivermanager      | Automatic driver setup |
 | maven-surefire-plugin | Runs tests             |
+| extentreports         | HTML Reporting purpose |
 
 📌 Maven automatically downloads all required libraries.
 
